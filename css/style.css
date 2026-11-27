@@ -653,16 +653,18 @@ a {
   }
 
   .device-card {
-    width: 68%;
+    width: 48%;
   }
 
   .device-card-ios {
     left: 0;
     top: 0;
+    transform: rotate(-4deg);
   }
 
   .device-card-android {
     right: 0;
     bottom: 0;
+    transform: rotate(4deg);
   }
 }
