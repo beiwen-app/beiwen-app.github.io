@@ -91,6 +91,7 @@ const translations = {
       support: "支持",
       privacy: "隐私政策",
       terms: "使用条款",
+      catalog: "全部产品与开源项目",
       note: "无论你使用 iOS 还是 Android，我们都帮你在离线时找到可参考的答案。"
     },
     supportPage: {
@@ -257,6 +258,7 @@ const translations = {
       support: "Support",
       privacy: "Privacy policy",
       terms: "Terms of use",
+      catalog: "All products and open-source projects",
       note: "We help you find useful answers offline on iOS and Android."
     },
     supportPage: {
@@ -402,6 +404,7 @@ function setLocale(lang) {
   updateMeta();
   updateImages();
   updateAppStoreLinks();
+  updateCatalogHubLinks();
   updateLocaleButtons();
 }
 
@@ -487,6 +490,13 @@ function updateMeta() {
 function updateAppStoreLinks() {
   document.querySelectorAll("[data-app-store-link]").forEach((link) => {
     link.href = appStoreLinks[currentLang];
+  });
+}
+
+function updateCatalogHubLinks() {
+  const destination = currentLang === "en" ? "https://hddevteam.github.io/en/" : "https://hddevteam.github.io/";
+  document.querySelectorAll("[data-catalog-hub-link]").forEach((link) => {
+    link.href = destination;
   });
 }
 
