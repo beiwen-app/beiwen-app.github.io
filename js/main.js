@@ -111,6 +111,10 @@ const translations = {
           title: "高风险内容",
           desc: "如果你遇到毒蛇、蘑菇、野外植物、医疗或法律等高风险问题，请把回答当作线索，并及时寻求专业帮助。"
         },
+        e: {
+          title: "断网时如何使用备问",
+          desc: "第一次使用本地 AI 前，先在有网络时从模型中心下载并安装模型，等状态显示“可用”。之后可断开网络，用简短问题测试问答；需要图片线索时，可在提问中附上照片。翻译和图片观察结果适合辅助参考，高风险情况仍应寻求专业帮助。"
+        },
         d: {
           title: "联系",
           desc: "还需要帮助？请给我们发邮件："
@@ -277,6 +281,10 @@ const translations = {
         c: {
           title: "High-risk content",
           desc: "If you’re dealing with snakes, mushrooms, wild plants, medical, or legal questions, treat the answer as a clue and seek professional help."
+        },
+        e: {
+          title: "Using Beiwen without a connection",
+          desc: "Before using local AI offline, download and install a model from Model Center while you have internet access, then wait for its status to show Ready. After that, disconnect and test with a short question. Attach a photo when you need image-based clues. Treat translations and image observations as references, and seek professional help for high-risk situations."
         },
         d: {
           title: "Contact",
