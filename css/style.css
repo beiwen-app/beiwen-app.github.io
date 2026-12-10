@@ -646,6 +646,13 @@ a {
 }
 
 @media (max-width: 1080px) {
+  #platforms,
+  #features,
+  #gallery,
+  .app-directory {
+    scroll-margin-top: 8.5rem;
+  }
+
   .hero {
     grid-template-columns: 1fr;
   }
@@ -756,12 +763,12 @@ a {
   .device-card-ios {
     left: 0;
     top: 0;
-    transform: rotate(-4deg);
+    transform: none;
   }
 
   .device-card-android {
     right: 0;
     bottom: 0;
-    transform: rotate(4deg);
+    transform: none;
   }
 }

@@ -320,7 +320,7 @@ const translations = {
       privacy: "Privacy policy",
       terms: "Terms of use",
       accessibility: "Accessibility",
-      catalog: "All products and open-source projects",
+      catalog: "Products & open source",
       note: "We help you find useful answers offline on iOS and Android."
     },
     supportPage: {
@@ -632,6 +632,7 @@ function updateCrossPromoLocale() {
     return;
   }
 
+  promo.removeAttribute("data-mounted");
   const replacement = document.createElement("script");
   replacement.src = script.src;
   replacement.defer = true;
