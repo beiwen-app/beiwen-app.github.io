@@ -11,7 +11,9 @@ const translations = {
       terms: "条款"
     },
     common: {
-      backHome: "返回首页"
+      backHome: "返回首页",
+      chinese: "中文",
+      english: "英文"
     },
     hero: {
       kicker: "离线优先 · iPhone AI 助理",
@@ -87,10 +89,37 @@ const translations = {
         5: "模型中心"
       }
     },
+    imageAlt: {
+      appIcon: "备问应用图标",
+      hero: {
+        iosHome: "备问 iOS 主界面",
+        androidHome: "备问 Android 主界面"
+      },
+      ios: {
+        home: "备问 iOS 首页",
+        imageObservation: "备问 iOS 图片观察",
+        translation: "备问 iOS 翻译",
+        answer: "备问 iOS 回答界面",
+        modelCenter: "备问 iOS 模型中心"
+      },
+      android: {
+        home: "备问 Android 首页",
+        imageObservation: "备问 Android 图片观察",
+        translation: "备问 Android 翻译",
+        answer: "备问 Android 回答界面",
+        modelCenter: "备问 Android 模型中心"
+      },
+      gallery: {
+        home: "备问首页界面",
+        answer: "备问回答界面",
+        androidModelCenter: "备问 Android 模型中心"
+      }
+    },
     footer: {
       support: "支持",
       privacy: "隐私政策",
       terms: "使用条款",
+      accessibility: "无障碍",
       catalog: "全部产品与开源项目",
       note: "无论你使用 iOS 还是 Android，我们都帮你在离线时找到可参考的答案。"
     },
@@ -182,7 +211,9 @@ const translations = {
       terms: "Terms"
     },
     common: {
-      backHome: "Back home"
+      backHome: "Back home",
+      chinese: "Chinese",
+      english: "English"
     },
     hero: {
       kicker: "Offline-first · iPhone AI assistant",
@@ -258,11 +289,38 @@ const translations = {
         5: "Model center"
       }
     },
+    imageAlt: {
+      appIcon: "Beiwen app icon",
+      hero: {
+        iosHome: "Beiwen iOS main screen",
+        androidHome: "Beiwen Android main screen"
+      },
+      ios: {
+        home: "Beiwen iOS home screen",
+        imageObservation: "Beiwen iOS image observation screen",
+        translation: "Beiwen iOS translation screen",
+        answer: "Beiwen iOS answer screen",
+        modelCenter: "Beiwen iOS model center"
+      },
+      android: {
+        home: "Beiwen Android home screen",
+        imageObservation: "Beiwen Android image observation screen",
+        translation: "Beiwen Android translation screen",
+        answer: "Beiwen Android answer screen",
+        modelCenter: "Beiwen Android model center"
+      },
+      gallery: {
+        home: "Beiwen home screen",
+        answer: "Beiwen answer screen",
+        androidModelCenter: "Beiwen Android model center"
+      }
+    },
     footer: {
       support: "Support",
       privacy: "Privacy policy",
       terms: "Terms of use",
-      catalog: "All products and open-source projects",
+      accessibility: "Accessibility",
+      catalog: "Products & open source",
       note: "We help you find useful answers offline on iOS and Android."
     },
     supportPage: {
@@ -351,28 +409,28 @@ const appStoreLinks = {
 const pageMeta = {
   home: {
     zh: {
-      title: "备问 Beiwen - 离线优先的应急 AI 助理",
-      description: "没网或信号弱时，你也可以用备问的本地模型问答、翻译和查看图片线索，尽快获得可参考的信息。"
+      title: "备问 Beiwen — 离线 AI 助手：问答、翻译与图片观察",
+      description: "备问是一款离线优先的 AI 助手，可在无网或弱信号时使用本地模型进行问答、翻译和图片观察。了解其设备端处理方式、回答限制与支持平台。"
     },
     en: {
-      title: "Beiwen - An Offline-First AI Assistant",
-      description: "When you’re offline or on a weak signal, use Beiwen for local Q&A, translation, and image clues to get useful context sooner."
+      title: "Beiwen — Offline AI Assistant for Q&A, Translation & Image Observation",
+      description: "Use Beiwen’s offline-first AI assistant for questions, translation, and image observations on weak or absent connections. Learn about on-device processing and the limits of AI-generated answers."
     }
   },
   support: {
     zh: {
       title: "备问支持",
-      description: "查看模型下载、iPhone 与 Android 使用提示和高风险内容说明；需要帮助时，联系我们。"
+      description: "查找备问使用帮助，包括模型下载、iPhone 与 Android 的设备提示、离线使用和高风险内容说明；页面也提供联系支持的方式。"
     },
     en: {
       title: "Beiwen Support",
-      description: "Find tips for model downloads, using Beiwen on iPhone or Android, and handling high-risk questions. Contact us if you need more help."
+      description: "Find help with model downloads, iPhone and Android use, offline setup, and high-risk questions, with contact support details."
     }
   },
   privacy: {
     zh: {
       title: "备问隐私政策",
-      description: "备问隐私政策，说明本地模型、图片与回答处理、平台差异和联系方式。"
+      description: "阅读备问隐私政策，了解离线优先设计、本地模型运行、下载模型时产生的网络元数据，以及问答内容和设备信息的处理方式。"
     },
     en: {
       title: "Beiwen Privacy Policy",
@@ -382,7 +440,7 @@ const pageMeta = {
   terms: {
     zh: {
       title: "备问使用条款",
-      description: "备问使用条款，说明 AI 输出仅供参考、本地模型可用性、平台差异和用户责任。"
+      description: "阅读备问使用条款，了解本地模型与回答的限制、风险提示和用户责任，以及在 iPhone 与 Android 设备上使用应用时适用的条件。"
     },
     en: {
       title: "Beiwen Terms of Use",
@@ -413,6 +471,8 @@ function setLocale(lang) {
   updateImages();
   updateAppStoreLinks();
   updateCatalogHubLinks();
+  updateAppDirectoryLocale();
+  updateCrossPromoLocale();
   updateLocaleButtons();
 }
 
@@ -424,6 +484,13 @@ function applyTranslations() {
     }
 
     element.innerHTML = translation;
+  });
+
+  document.querySelectorAll("[data-i18n-alt]").forEach((element) => {
+    const translation = resolveTranslation(element.dataset.i18nAlt);
+    if (translation != null) {
+      element.alt = translation;
+    }
   });
 }
 
@@ -474,8 +541,6 @@ function updateImages() {
       const prefix = pageKey === "privacy" || pageKey === "terms" ? "../" : "";
       image.src = `${prefix}${imageMapping[key]}`;
     }
-    const label = image.closest("figure")?.querySelector("figcaption")?.textContent?.trim() || image.alt;
-    image.alt = label;
   });
 }
 
@@ -487,12 +552,25 @@ function updateMeta() {
   const description = selected.description;
 
   document.title = title;
+  document.querySelector('meta[property="og:site_name"]')?.setAttribute(
+    "content",
+    currentLang === "en" ? "Beiwen" : "备问 Beiwen"
+  );
+  document.querySelector('meta[property="og:title"]')?.setAttribute("content", title);
+  document.querySelector('meta[name="twitter:title"]')?.setAttribute("content", title);
   const metaDescription = document.querySelector('meta[name="description"]');
   if (metaDescription) {
     metaDescription.setAttribute("content", description);
   }
   document.querySelector('meta[property="og:description"]')?.setAttribute("content", description);
   document.querySelector('meta[name="twitter:description"]')?.setAttribute("content", description);
+  const imageAlt = currentLang === "en" ? "Beiwen app icon" : "备问应用图标";
+  document.querySelector('meta[property="og:image:alt"]')?.setAttribute("content", imageAlt);
+  document.querySelector('meta[name="twitter:image:alt"]')?.setAttribute("content", imageAlt);
+  document.querySelector('meta[property="og:locale"]')?.setAttribute(
+    "content",
+    currentLang === "en" ? "en_US" : "zh_CN"
+  );
 }
 
 function updateAppStoreLinks() {
@@ -506,6 +584,59 @@ function updateCatalogHubLinks() {
   document.querySelectorAll("[data-catalog-hub-link]").forEach((link) => {
     link.href = destination;
   });
+}
+
+function updateAppDirectoryLocale() {
+  const suffix = currentLang === "en" ? "En" : "Zh";
+
+  document.querySelectorAll("[data-app-directory-title]").forEach((title) => {
+    const text = title.dataset[`title${suffix}`];
+    if (text) {
+      title.textContent = text;
+    }
+  });
+
+  document.querySelectorAll("[data-app-card-link]").forEach((link) => {
+    const name = link.dataset[`name${suffix}`];
+    const href = link.dataset[`url${suffix}`];
+    if (name) {
+      link.textContent = name;
+    }
+    if (href) {
+      link.href = href;
+    }
+  });
+
+  document.querySelectorAll("[data-app-card-description]").forEach((description) => {
+    const text = description.dataset[`description${suffix}`];
+    if (text) {
+      description.textContent = text;
+    }
+  });
+}
+
+function updateCrossPromoLocale() {
+  const promo = document.querySelector("#hddevteam-cross-promo");
+  if (!promo) {
+    return;
+  }
+
+  const language = localeByLang[currentLang];
+  if (promo.dataset.lang === language) {
+    return;
+  }
+  promo.dataset.lang = language;
+
+  const script = document.querySelector('script[src^="https://hddevteam.github.io/assets/js/cross-promo.js"]');
+  if (!script) {
+    return;
+  }
+
+  promo.removeAttribute("data-mounted");
+  const replacement = document.createElement("script");
+  replacement.src = script.src;
+  replacement.defer = true;
+  script.replaceWith(replacement);
 }
 
 function updateLocaleButtons() {
