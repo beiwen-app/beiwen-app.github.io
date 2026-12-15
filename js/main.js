@@ -26,19 +26,22 @@ const translations = {
       pill3: "图片 + 翻译 + 应急问答",
       iosCaption: "iOS 版主界面",
       androidCaption: "Android 版主界面",
-      appStoreNote: "在 iPhone 上，你可以使用本地模型，也可以选择打赏支持；Android 版请以实际上架情况为准。"
+      appStoreNote: "iPhone 版需 iOS 26 及以上系统；Android 版已上架 Google Play，支持 Android 15 及以上系统。价格与地区供应以商店为准。"
+    },
+    store: {
+      googlePlay: "前往 Google Play 下载"
     },
     platforms: {
       kicker: "双端版本",
       title: "在 iPhone 和 Android 上，随时先问",
       subtitle: "无论你用 iPhone 还是 Android，都可以先进入主界面，再按需下载模型。我们按平台特点安排体验：iPhone 会在模型就绪后进行轻量预热，帮你减少首次等待；Android 广告不会挡住输入、停止操作或风险提示。",
       ios: {
-        badge: "iPhone / iPad",
+        badge: "仅限 iPhone · iOS 26+",
         title: "iPhone 版",
         desc: "你可以先进入主界面，再按需下载模型；模型就绪后，我们会提前完成轻量预热，帮你减少第一次提问的等待。",
         point1: "没有模型也能先浏览和准备",
         point2: "下载、校验和安装状态清晰可见",
-        point3: "你可免费使用，也可选择打赏支持"
+        point3: "价格与地区供应以商店为准"
       },
       android: {
         badge: "Android 15+",
@@ -46,7 +49,8 @@ const translations = {
         desc: "你可在 Android 15 或更新版本使用备问；广告不会打断输入，也不会遮住停止按钮和风险提示。",
         point1: "支持 Android 15 或更新版本",
         point2: "回答、停止按钮和风险提示清楚可见",
-        point3: "模型下载可在后台继续"
+        point3: "模型下载可在后台继续",
+        point4: "价格与地区供应以商店为准"
       }
     },
     features: {
@@ -68,6 +72,10 @@ const translations = {
       card4: {
         title: "翻译与应急短句",
         desc: "需要问路、求助或说明身体不适时，你可以快速准备简短沟通文本，减少临场组织语言的压力。"
+      },
+      card5: {
+        title: "iPhone 文档摘要与追问",
+        desc: "在 iPhone 版中支持文档预览、摘要与追问。打开 PDF，先看摘要，再针对原文追问，帮你更快抓住重点。"
       }
     },
     gallery: {
@@ -134,7 +142,7 @@ const translations = {
         },
         b: {
           title: "iPhone 和 Android",
-          desc: "在 iPhone 上，模型就绪后会进行预热，帮你减少首次提问的等待；在 Android 上，广告不会遮挡回答或停止按钮。你也可以选择打赏支持 iPhone 版。"
+          desc: "iPhone 版仅限 iPhone 并需 iOS 26 及以上系统，模型就绪后会进行预热，帮你减少首次提问的等待；Android 版支持 Android 15 及以上系统，广告不会遮挡回答或停止按钮。价格与地区供应以商店为准。"
         },
         c: {
           title: "高风险内容",
@@ -226,19 +234,22 @@ const translations = {
       pill3: "Images + translation + emergency Q&A",
       iosCaption: "iOS home screen",
       androidCaption: "Android home screen",
-      appStoreNote: "On iPhone, you can use a local model and optionally support us with a tip. Check the current release status for Android."
+      appStoreNote: "iPhone requires iOS 26 or later; Android is available on Google Play for Android 15 or later. Pricing and regional availability vary by store."
+    },
+    store: {
+      googlePlay: "Get it on Google Play"
     },
     platforms: {
       kicker: "Two platforms",
       title: "Ask first on iPhone or Android",
       subtitle: "Whichever phone you use, you can open the main screen first and download a model when you’re ready. We tune each version to its platform: on iPhone, a light warm-up after the model is ready helps shorten your first wait; on Android, ads stay clear of your input, stop control, and safety notes.",
       ios: {
-        badge: "iPhone / iPad",
+        badge: "iPhone only · iOS 26+",
         title: "iPhone version",
         desc: "You can open the app before downloading a model. Once it’s ready, we warm it up in the background to help shorten your first wait.",
         point1: "Explore before downloading a model",
         point2: "See download, verification, and install progress",
-        point3: "Use it for free, with an optional tip to support us"
+        point3: "Pricing and regional availability vary by store"
       },
       android: {
         badge: "Android 15+",
@@ -246,7 +257,8 @@ const translations = {
         desc: "Use Beiwen on Android 15 or later; ads never interrupt your input or cover the Stop control and safety notes.",
         point1: "Use Android 15 or later",
         point2: "Keep answers, Stop, and safety notes in view",
-        point3: "Continue model downloads in the background"
+        point3: "Continue model downloads in the background",
+        point4: "Pricing and regional availability vary by store"
       }
     },
     features: {
@@ -268,6 +280,10 @@ const translations = {
       card4: {
         title: "Translation and emergency phrases",
         desc: "When you need directions, help, or a way to explain a health concern, quickly prepare a short message and spend less time searching for words."
+      },
+      card5: {
+        title: "iPhone document summaries and follow-ups",
+        desc: "On iPhone, preview documents, generate summaries, and ask follow-up questions. Open a PDF, review the summary first, then ask follow-up questions about the source text."
       }
     },
     gallery: {
@@ -334,7 +350,7 @@ const translations = {
         },
         b: {
           title: "iPhone and Android",
-          desc: "On iPhone, a warm-up after the model is ready can shorten your first wait; on Android, ads won’t cover your answer or Stop control. You can also choose to support the iPhone version with a tip."
+          desc: "The iPhone version is iPhone only and requires iOS 26 or later, with a warm-up after the model is ready to shorten your first wait; the Android version requires Android 15 or later, and ads will not cover your answer or Stop control. Pricing and regional availability vary by store."
         },
         c: {
           title: "High-risk content",
