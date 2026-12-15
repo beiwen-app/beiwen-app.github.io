@@ -425,42 +425,42 @@ const appStoreLinks = {
 const pageMeta = {
   home: {
     zh: {
-      title: "备问 Beiwen — 离线 AI 助手：问答、翻译与图片观察",
-      description: "备问是一款离线优先的 AI 助手，可在无网或弱信号时使用本地模型进行问答、翻译和图片观察。了解其设备端处理方式、回答限制与支持平台。"
+      title: "备问 Beiwen — 离线优先本地 AI 助手：支持手机无网问答、多语言翻译、图片观察与 iPhone 文档摘要",
+      description: "备问是一款离线优先的本地 AI 助手，可在无网、弱信号或省流量时进行应急问答、短句翻译、图片观察以及 iPhone 文档摘要与追问。无需账号即可先进入主界面并按需下载模型，支持仅限 iPhone 的 iOS 26+ 与 Android 15+ 设备，所有回答仅供参考，价格与地区供应以商店为准。"
     },
     en: {
-      title: "Beiwen — Offline AI Assistant for Q&A, Translation & Image Observation",
-      description: "Use Beiwen’s offline-first AI assistant for questions, translation, and image observations on weak or absent connections. Learn about on-device processing and the limits of AI-generated answers."
+      title: "Beiwen — Offline AI Assistant for Q&A & Translation",
+      description: "Beiwen is an offline-first AI assistant for Q&A, translation, image observation, and iPhone PDF summaries without signal. Supports iOS 26+ and Android 15+."
     }
   },
   support: {
     zh: {
-      title: "备问支持",
-      description: "查找备问使用帮助，包括模型下载、iPhone 与 Android 的设备提示、离线使用和高风险内容说明；页面也提供联系支持的方式。"
+      title: "备问支持中心 — 本地模型下载、iPhone 与 Android 离线使用指南、高风险提示与联系方式",
+      description: "获取备问使用帮助与常见问题解答，涵盖本地模型下载与校验安装、仅限 iPhone 的 iOS 26+ 预热机制、Android 15+ 交互保障、断网使用步骤、iPhone 文档摘要及高风险内容提示。如需进一步协助或反馈问题，可通过页面提供的官方支持邮箱联系我们，价格与地区供应以商店为准。"
     },
     en: {
-      title: "Beiwen Support",
-      description: "Find help with model downloads, iPhone and Android use, offline setup, and high-risk questions, with contact support details."
+      title: "Beiwen Support — Model Downloads & Offline Guide",
+      description: "Get help with Beiwen model downloads, verification, iPhone iOS 26+ and Android 15+ tips, offline setup, high-risk content notices, and support email."
     }
   },
   privacy: {
     zh: {
-      title: "备问隐私政策",
-      description: "阅读备问隐私政策，了解离线优先设计、本地模型运行、下载模型时产生的网络元数据，以及问答内容和设备信息的处理方式。"
+      title: "备问隐私政策 — 离线优先本地模型运行、网络元数据说明、图片问答处理与双端平台差异",
+      description: "阅读备问隐私政策，详细了解应用如何坚持离线优先与最少数据收集原则，在无账号和无云端聊天记录的情况下运行本地模型。说明涵盖模型下载时的标准网络元数据、设备端图片与问答处理方式、高风险内容参考属性，以及 iPhone 应用内打赏与 Android 广告组件在各平台上的隐私差异与联系邮箱。"
     },
     en: {
-      title: "Beiwen Privacy Policy",
-      description: "Beiwen privacy policy covering local models, image and answer processing, platform differences, and contact information."
+      title: "Beiwen Privacy Policy — On-Device AI & Data Use",
+      description: "Read the Beiwen privacy policy covering offline-first design, on-device model execution, download metadata, image and answer handling, and platform rules."
     }
   },
   terms: {
     zh: {
-      title: "备问使用条款",
-      description: "阅读备问使用条款，了解本地模型与回答的限制、风险提示和用户责任，以及在 iPhone 与 Android 设备上使用应用时适用的条件。"
+      title: "备问使用条款 — 本地模型可用性说明、回答仅供参考声明、双端平台规则与用户使用责任",
+      description: "阅读备问使用条款，了解本地模型生成回答、翻译、图片观察与文档摘要的仅供参考性质及局限性，特别是在医疗、法律、安全与应急场景下的核实要求。条款同时说明模型下载、校验与可用状态、仅限 iPhone 与 Android 平台的商业化与核心功能保障，以及用户对输入内容和生成结果的合法使用责任。"
     },
     en: {
-      title: "Beiwen Terms of Use",
-      description: "Beiwen terms of use covering reference-only AI output, local model availability, platform differences, and user responsibility."
+      title: "Beiwen Terms of Use — Reference AI & User Rules",
+      description: "Review the Beiwen terms of use covering reference-only AI output, local model download and readiness states, iPhone and Android rules, and user duties."
     }
   }
 };
