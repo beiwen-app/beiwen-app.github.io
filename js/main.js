@@ -152,6 +152,10 @@ const translations = {
           title: "断网时如何使用备问",
           desc: "第一次使用本地 AI 前，先在有网络时从模型中心下载并安装模型，等状态显示“可用”。之后可断开网络，用简短问题测试问答；需要图片线索时，可在提问中附上照片。翻译和图片观察结果适合辅助参考，高风险情况仍应寻求专业帮助。"
         },
+        f: {
+          title: "iPhone 离线查阅 PDF 说明书",
+          desc: "这里以 iPhone 的普通 PDF 为例：出行前请在有网络时从模型中心下载并安装本地模型，等状态显示“可用”，并将需要查阅的 PDF 说明书保存到本机。出发前可先断网测试打开预览、先看摘要，再针对具体操作追问（例如如何更改某项设备设置）。生成结果仅供参考，务必对照原始页面核实细节。"
+        },
         d: {
           title: "联系",
           desc: "还需要帮助？请给我们发邮件："
@@ -359,6 +363,10 @@ const translations = {
         e: {
           title: "Using Beiwen without a connection",
           desc: "Before using local AI offline, download and install a model from Model Center while you have internet access, then wait for its status to show Ready. After that, disconnect and test with a short question. Attach a photo when you need image-based clues. Treat translations and image observations as references, and seek professional help for high-risk situations."
+        },
+        f: {
+          title: "Offline PDF manuals on iPhone",
+          desc: "This example is for a standard PDF on iPhone: before travel, download and install a local model from Model Center while online, wait until its status shows Ready, and save the PDF manuals you need locally on your device. Before departure, go offline and test previewing the document, reviewing the summary first, and asking a follow-up question about a specific operation (for example, how to change a device setting). Generated results are for reference only—always check the original pages to verify details."
         },
         d: {
           title: "Contact",
