@@ -156,6 +156,10 @@ const translations = {
           title: "iPhone 离线查阅 PDF 说明书",
           desc: "这里以 iPhone 的普通 PDF 为例：出行前请在有网络时从模型中心下载并安装本地模型，等状态显示“可用”，并将需要查阅的 PDF 说明书保存到本机。出发前可先断网测试打开预览、先看摘要，再针对具体操作追问（例如如何更改某项设备设置）。生成结果仅供参考，务必对照原始页面核实细节。"
         },
+        g: {
+          title: "在 iPhone 对话中粘贴图片或文字",
+          desc: "在 iPhone 上的备问 1.9.0 版本中，你可以从其他 App 复制图片或文字，直接粘贴到备问对话输入框。例如：从设备说明页复制操作界面图片，粘贴后核对已添加的附图，再问“这张图里的哪项是连接设置？”。从其他 App 复制的富文本会自动转为纯文本插入，发送前请先确认内容。当已选择本地处理且支持图片的兼容本地模型状态显示“可用”时，可直接用本地 AI 分析；若部分图片无法添加，请按界面提示重新复制，已粘贴的文字仍会保留。分析结果仅供参考。"
+        },
         d: {
           title: "联系",
           desc: "还需要帮助？请给我们发邮件："
@@ -367,6 +371,10 @@ const translations = {
         f: {
           title: "Offline PDF manuals on iPhone",
           desc: "This example is for a standard PDF on iPhone: before travel, download and install a local model from Model Center while online, wait until its status shows Ready, and save the PDF manuals you need locally on your device. Before departure, go offline and test previewing the document, reviewing the summary first, and asking a follow-up question about a specific operation (for example, how to change a device setting). Generated results are for reference only—always check the original pages to verify details."
+        },
+        g: {
+          title: "Pasting images or text in iPhone chat",
+          desc: "In Beiwen version 1.9.0 on iPhone, you can copy images or text from another app and paste them directly into the Beiwen chat input. For example, copy an interface image from a device instruction page, paste it, check the attached image, and ask, “Which item in this image is the connection setting?” Rich text copied from other apps is inserted as plain text, so confirm the content before sending. When local processing is selected and a compatible local model that supports images shows Ready, you can analyze it with local AI. If some images cannot be added, follow the on-screen prompt to copy them again; any pasted text is kept. Results are for reference only."
         },
         d: {
           title: "Contact",
