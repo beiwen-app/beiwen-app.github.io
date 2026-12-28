@@ -160,6 +160,10 @@ const translations = {
           title: "在 iPhone 对话中粘贴图片或文字",
           desc: "在 iPhone 上的备问 1.9.0 版本中，你可以从其他 App 复制图片或文字，直接粘贴到备问对话输入框。例如：从设备说明页复制操作界面图片，粘贴后核对已添加的附图，再问“这张图里的哪项是连接设置？”。从其他 App 复制的富文本会自动转为纯文本插入，发送前请先确认内容。当已选择本地处理且支持图片的兼容本地模型状态显示“可用”时，可直接用本地 AI 分析；若部分图片无法添加，请按界面提示重新复制，已粘贴的文字仍会保留。分析结果仅供参考。"
         },
+        h: {
+          title: "在 iPhone 回答太长时如何停止并重新提问",
+          desc: "在 iPhone 版备问 1.9.0 中，回答会逐段输出并可随时停止。例如旅途中询问设备操作时，如果回答过长，可点击当前输入区中的红色“停止”按钮，再重新提出更具体的一条问题，如“只告诉我切换设置的前三步”。当兼容的本地模型状态显示“可用”且已选择本地处理时，这一流程可用于离线使用。收到结果后请对照原说明核对。"
+        },
         d: {
           title: "联系",
           desc: "还需要帮助？请给我们发邮件："
@@ -375,6 +379,10 @@ const translations = {
         g: {
           title: "Pasting images or text in iPhone chat",
           desc: "In Beiwen version 1.9.0 on iPhone, you can copy images or text from another app and paste them directly into the Beiwen chat input. For example, copy an interface image from a device instruction page, paste it, check the attached image, and ask, “Which item in this image is the connection setting?” Rich text copied from other apps is inserted as plain text, so confirm the content before sending. When local processing is selected and a compatible local model that supports images shows Ready, you can analyze it with local AI. If some images cannot be added, follow the on-screen prompt to copy them again; any pasted text is kept. Results are for reference only."
+        },
+        h: {
+          title: "How to stop a long answer on iPhone and ask again",
+          desc: "In Beiwen 1.9.0 on iPhone, answers stream out in parts and you can stop them at any time. For example, if you ask about a device operation while traveling and the answer runs too long, tap the red Stop button in the current input area, then ask one more specific question such as “Only tell me the first three steps to switch the setting.” This works offline when a compatible local model shows Ready and local processing is selected. Check the result against the original instructions."
         },
         d: {
           title: "Contact",
