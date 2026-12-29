@@ -164,6 +164,10 @@ const translations = {
           title: "在 iPhone 回答太长时如何停止并重新提问",
           desc: "在 iPhone 版备问 1.9.0 中，回答会逐段输出并可随时停止。例如旅途中询问设备操作时，如果回答过长，可点击当前输入区中的红色“停止”按钮，再重新提出更具体的一条问题，如“只告诉我切换设置的前三步”。当兼容的本地模型状态显示“可用”且已选择本地处理时，这一流程可用于离线使用。收到结果后请对照原说明核对。"
         },
+        i: {
+          title: "在 iPhone 复制单条回答到备忘录",
+          desc: "在 iPhone 版备问 1.9.0 中，你可以将单条已完成的回答复制到个人备忘录。请等回答完全生成并核对内容后，点击该条回答上的复制图标；看到短暂的对勾提示后，再粘贴到“备忘录”或其他选定的 App。复制的文本可能会保留 Markdown 格式符号。此操作仅复制当前这一条回答的文字，不会复制整段对话、图片或 PDF，也不会自动保存到其他 App。"
+        },
         d: {
           title: "联系",
           desc: "还需要帮助？请给我们发邮件："
@@ -383,6 +387,10 @@ const translations = {
         h: {
           title: "How to stop a long answer on iPhone and ask again",
           desc: "In Beiwen 1.9.0 on iPhone, answers stream out in parts and you can stop them at any time. For example, if you ask about a device operation while traveling and the answer runs too long, tap the red Stop button in the current input area, then ask one more specific question such as “Only tell me the first three steps to switch the setting.” This works offline when a compatible local model shows Ready and local processing is selected. Check the result against the original instructions."
+        },
+        i: {
+          title: "Copy a single reply to Notes on iPhone",
+          desc: "In Beiwen 1.9.0 on iPhone, you can copy a single completed reply into your personal notes. Wait until the answer finishes generating and verify the content, then tap the copy icon on that response. After the brief checkmark appears, paste it into Notes or another app you choose. Copied text may keep Markdown formatting characters. This copies only the text of that one reply—not the whole conversation, images, or a PDF—and it does not autosave to another app."
         },
         d: {
           title: "Contact",
