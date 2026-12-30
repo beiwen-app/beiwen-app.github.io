@@ -168,6 +168,10 @@ const translations = {
           title: "在 iPhone 复制单条回答到备忘录",
           desc: "在 iPhone 版备问 1.9.0 中，你可以将单条已完成的回答复制到个人备忘录。请等回答完全生成并核对内容后，点击该条回答上的复制图标；看到短暂的对勾提示后，再粘贴到“备忘录”或其他选定的 App。复制的文本可能会保留 Markdown 格式符号。此操作仅复制当前这一条回答的文字，不会复制整段对话、图片或 PDF，也不会自动保存到其他 App。"
         },
+        j: {
+          title: "在 iPhone 查看历史会话并开启新聊天",
+          desc: "例如在旅行前用备问问过相机设置，到了现场，可以在 iPhone 版 1.9.0 的首页点击左上角的时钟图标打开“历史会话”，按标题和时间找到对应会话，查看之前的回答。若要离线继续追问，需确保兼容的本地模型状态显示“可用”且已选择本地处理。如果要聊不同话题，可在“历史会话”中点击“新建聊天”。历史会话只用于查看仍保存在应用中的聊天，不是恢复已删除聊天、备份或同步旧附件的功能。以上步骤适用于 iPhone。"
+        },
         d: {
           title: "联系",
           desc: "还需要帮助？请给我们发邮件："
@@ -391,6 +395,10 @@ const translations = {
         i: {
           title: "Copy a single reply to Notes on iPhone",
           desc: "In Beiwen 1.9.0 on iPhone, you can copy a single completed reply into your personal notes. Wait until the answer finishes generating and verify the content, then tap the copy icon on that response. After the brief checkmark appears, paste it into Notes or another app you choose. Copied text may keep Markdown formatting characters. This copies only the text of that one reply—not the whole conversation, images, or a PDF—and it does not autosave to another app."
+        },
+        j: {
+          title: "Revisit past answers or start a new chat on iPhone",
+          desc: "Suppose you asked Beiwen about camera settings before a trip. On location, tap the clock icon at the top left of Home in the iPhone app version 1.9.0 to open History, find the conversation by title and time, and review the earlier answer. Asking a follow-up offline requires a compatible local model showing Ready and local processing selected. For a different topic, tap New Chat from History. History is for conversations still saved in the app; it is not a way to recover deleted chats or to back up or sync old attachments. These steps apply to iPhone."
         },
         d: {
           title: "Contact",
