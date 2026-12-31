@@ -138,7 +138,7 @@ const translations = {
       cards: {
         a: {
           title: "模型下载",
-          desc: "你可以先打开首页，再决定是否下载本地模型。下载完成后，请等模型完成校验和安装，直到状态显示“可用”再开始使用。"
+          desc: "你可以先打开首页，再决定是否下载本地模型。下载完成后，请等模型完成校验和安装，直到状态显示“可用”再开始使用。在 iPhone 版备问 1.9.0 中，当所选模型已安装且状态允许时，可使用“测试模型”进行检查：系统会先尝试 GPU，仅在 GPU 失败后才回退到 CPU，并使用通过测试的后端；如果已保存同版本的测试选择，则会跳过强制重新运行。出行前，请选择已就绪的本地模型，等状态显示“可用”后再断网用简单问题测试一次；这只是检查流程，不构成任何结果保证，且仅适用于 iPhone。"
         },
         b: {
           title: "iPhone 和 Android",
@@ -366,7 +366,7 @@ const translations = {
       cards: {
         a: {
           title: "Model downloads",
-          desc: "You can open the home screen before downloading a local model. After the download, wait for verification and installation to finish and the status to show Ready."
+          desc: "You can open the home screen before downloading a local model. After the download, wait for verification and installation to finish and the status to show Ready. In Beiwen 1.9.0 on iPhone, when the selected model is installed and its state permits, you can use Test Model to check it: it tries GPU first, falls back to CPU only after a GPU failure, and uses the passing backend. If a saved test choice for the same version already exists, it skips a forced rerun. Before a trip, select the ready local model, wait until its status shows Ready, then go offline and try a simple question. This check is not a guarantee and applies to iPhone only."
         },
         b: {
           title: "iPhone and Android",
