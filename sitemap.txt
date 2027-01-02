@@ -3,3 +3,4 @@ https://beiwen-app.github.io/support.html
 https://beiwen-app.github.io/legal/accessibility.html
 https://beiwen-app.github.io/legal/privacy.html
 https://beiwen-app.github.io/legal/terms.html
+https://beiwen-app.github.io/guides/pdf-self-test.html

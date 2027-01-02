@@ -103,7 +103,7 @@ class TestSeoDiscoveryValidation(unittest.TestCase):
             self.assertEqual(result["keyFile"], KEY_FILE)
 
     def test_real_repo_passes(self) -> None:
-        result = seo_discovery.check_site(root=seo_discovery.DEFAULT_ROOT, today=TODAY)
+        result = seo_discovery.check_site(root=seo_discovery.DEFAULT_ROOT, today=date.today())
         self.assertEqual(result["status"], "ok")
         self.assertEqual(
             result["urls"],
@@ -113,6 +113,7 @@ class TestSeoDiscoveryValidation(unittest.TestCase):
                 "https://beiwen-app.github.io/legal/accessibility.html",
                 "https://beiwen-app.github.io/legal/privacy.html",
                 "https://beiwen-app.github.io/legal/terms.html",
+                "https://beiwen-app.github.io/guides/pdf-self-test.html",
             ],
         )
 
