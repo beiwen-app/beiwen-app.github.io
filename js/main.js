@@ -75,7 +75,8 @@ const translations = {
       },
       card5: {
         title: "iPhone 文档摘要与追问",
-        desc: "在 iPhone 版中支持文档预览、摘要与追问。打开 PDF，先看摘要，再针对原文追问，帮你更快抓住重点。"
+        desc: "在 iPhone 版中支持文档预览、摘要与追问。打开 PDF，先看摘要，再针对原文追问，帮你更快抓住重点。",
+        guideLink: "把一页 PDF 变成闭卷自测练习 →"
       }
     },
     gallery: {
@@ -154,7 +155,8 @@ const translations = {
         },
         f: {
           title: "iPhone 离线查阅 PDF 说明书",
-          desc: "这里以 iPhone 的普通 PDF 为例：出行前请在有网络时从模型中心下载并安装本地模型，等状态显示“可用”，并将需要查阅的 PDF 说明书保存到本机。出发前可先断网测试打开预览、先看摘要，再针对具体操作追问（例如如何更改某项设备设置）。生成结果仅供参考，务必对照原始页面核实细节。"
+          desc: "这里以 iPhone 的普通 PDF 为例：出行前请在有网络时从模型中心下载并安装本地模型，等状态显示“可用”，并将需要查阅的 PDF 说明书保存到本机。出发前可先断网测试打开预览、先看摘要，再针对具体操作追问（例如如何更改某项设备设置）。生成结果仅供参考，务必对照原始页面核实细节。",
+          guideLink: "把一页 PDF 变成闭卷自测练习 →"
         },
         g: {
           title: "在 iPhone 对话中粘贴图片或文字",
@@ -303,7 +305,8 @@ const translations = {
       },
       card5: {
         title: "iPhone document summaries and follow-ups",
-        desc: "On iPhone, preview documents, generate summaries, and ask follow-up questions. Open a PDF, review the summary first, then ask follow-up questions about the source text."
+        desc: "On iPhone, preview documents, generate summaries, and ask follow-up questions. Open a PDF, review the summary first, then ask follow-up questions about the source text.",
+        guideLink: "Turn One PDF Page into a Closed-Book Drill →"
       }
     },
     gallery: {
@@ -382,7 +385,8 @@ const translations = {
         },
         f: {
           title: "Offline PDF manuals on iPhone",
-          desc: "This example is for a standard PDF on iPhone: before travel, download and install a local model from Model Center while online, wait until its status shows Ready, and save the PDF manuals you need locally on your device. Before departure, go offline and test previewing the document, reviewing the summary first, and asking a follow-up question about a specific operation (for example, how to change a device setting). Generated results are for reference only—always check the original pages to verify details."
+          desc: "This example is for a standard PDF on iPhone: before travel, download and install a local model from Model Center while online, wait until its status shows Ready, and save the PDF manuals you need locally on your device. Before departure, go offline and test previewing the document, reviewing the summary first, and asking a follow-up question about a specific operation (for example, how to change a device setting). Generated results are for reference only—always check the original pages to verify details.",
+          guideLink: "Turn One PDF Page into a Closed-Book Drill →"
         },
         g: {
           title: "Pasting images or text in iPhone chat",
